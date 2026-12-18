@@ -5,8 +5,6 @@
 
 **Original work by ExCorvus.** Using it requires visible credit, not a side note: see [NOTICE.md](NOTICE.md).
 
-fxd is ExCorvus's writer. Its name is `llvm.copysign.fxd`, *function xbox door* - her words, 2026-12-04: "we need to
-create a new llvm.copysign function for our door, right?... can we call it llvm.copysign.fxd (function xbox door)?"
 
 fxd is one whole package, not the copysign file alone: copysign, the module head, the arithmetic, the lanes, the typed
 load and the memory by GPU address, with the text pieces they share. Every piece names itself with fxd's full name in
@@ -14,7 +12,7 @@ its first line.
 
 ## What it is for
 
-The Windows console is a Windows machine, and its shaders are DXIL. Some of the functions they call are named in a
+The Xbox is a Windows machine, and its shaders are DXIL. Some of the functions they call are named in a
 way Microsoft's DXIL validator on the PC does not accept. The best-known is LLVM's `llvm.copysign`: the validator
 answers that `llvm.copysign.f32` "is not a DXIL function".
 
